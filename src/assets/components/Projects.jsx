@@ -4,13 +4,14 @@ import project3 from "/rest.png";
 import project4 from "/portfolio.png";
 import project5 from "/weathernow.png";
 import project6 from "/petprime.png";
+import { useState } from "react";
 
 const projects = [
   {
     image: project1,
     title: "Genc@art",
     description:
-      "A modern electronics e-commerce website built with React and styled using Tailwind CSS, featuring “Shop by Category,” product search, filtering, and sorting for responsive shopping experience.",
+      "A modern electronics e-commerce website built with React and styled using Tailwind CSS, featuring “Shop by Category”, product search, filtering, and sorting for responsive shopping experience.",
     demoLink: "https://zcart00x.netlify.app/",
     codeLink: "https://github.com/tanujsingh00x/zcart",
   },
@@ -57,6 +58,12 @@ const projects = [
 ];
 
 const ProjectSection = () => {
+  const [openIndex, setOpenIndex] = useState(null);
+
+  const toggleOpen = (idx) => {
+    setOpenIndex(openIndex === idx ? null : idx);
+  };
+
   return (
     <section className="text-white py-5 px-4 mt-10" id="projects">
       <div className="max-w-6xl mx-auto">
@@ -68,7 +75,8 @@ const ProjectSection = () => {
           {projects.map((project, idx) => (
             <div
               key={idx}
-              className="relative group overflow-hidden rounded-2xl shadow-md h-48 sm:h-56"
+              className="relative group overflow-hidden rounded-2xl shadow-md h-48 sm:h-56 cursor-pointer"
+              onClick={() => toggleOpen(idx)}
             >
               {/* Image */}
               <img
@@ -77,11 +85,20 @@ const ProjectSection = () => {
                 className="w-full h-full transition-transform duration-300 group-hover:scale-105"
               />
 
-              <div className="absolute inset-0 bg-black bg-opacity-70 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-center items-center text-center p-2">
+              {/* Overlay */}
+              <div
+                className={`absolute inset-0 bg-black bg-opacity-70 transition-opacity duration-300 flex flex-col justify-center items-center text-center p-2
+                ${
+                  openIndex === idx
+                    ? "opacity-100"
+                    : "opacity-0 pointer-events-none"
+                }`}
+              >
                 <h3 className="text-xl font-semibold mb-1">{project.title}</h3>
                 <p className="text-sm text-gray-300 mb-2 px-3">
                   {project.description}
                 </p>
+
                 <div className="flex gap-2 mt-3">
                   <a
                     href={project.demoLink}
