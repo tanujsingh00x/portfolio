@@ -26,7 +26,7 @@ export default function SkillsSection() {
 
           {/* BACKEND */}
           <SkillCard
-            title="Backend (Basic)"
+            title="Backend"
             skills={[
               { icon: "/svg/node-svgrepo-com.svg", label: "Node JS" },
               { icon: "/svg/express-svgrepo-com.svg", label: "Express JS" },

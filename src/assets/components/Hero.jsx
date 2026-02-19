@@ -33,12 +33,12 @@ const Hero = () => {
         <div>
           <h1 className="text-4xl md:text-6xl font-bold mt-6">Tanuj Singh</h1>
           <h2 className="text-xl md:text-3xl font-semibold border-l-4 border-white pl-3 mt-2">
-            Frontend Developer
+            Full Stack Developer
           </h2>
         </div>
 
         <p className="text-xl md:text-2xl text-gray-100 max-w-xl">
-          I’m a Frontend Developer passionate about crafting clean, responsive,
+          I’m a Full Stack Developer passionate about crafting clean, responsive,
           and user-friendly web interfaces. I specialize in turning ideas into
           interactive experiences using modern technologies like React,
           TypeScript, and Tailwind CSS.

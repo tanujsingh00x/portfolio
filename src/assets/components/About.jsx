@@ -37,10 +37,10 @@ const About = () => {
           About Me
         </h2>
         <h3 className="text-2xl md:text-4xl font-semibold text-black mb-4">
-          Frontend Developer !
+          Full Stack Developer !
         </h3>
         <p className="text-xl md:text-2xl mb-6 text-gray-100">
-          Hi, I’m a frontend developer passionate about blending design and
+          Hi, I’m a Full Stack Developer passionate about blending design and
           technology to build beautiful, responsive web applications. I bring
           ideas to life using HTML, CSS, JavaScript, modern frameworks like
           React and Next.js, modern CSS frameworks like Tailwind CSS, and

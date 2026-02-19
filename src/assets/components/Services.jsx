@@ -6,7 +6,7 @@ const Services = () => {
           My Services
         </h2>
         <p className="text-base sm:text-2xl text-white max-w-2xl mx-auto mb-8 sm:mb-12">
-          As a Frontend Developer, I focus on crafting beautiful, optimizing and
+          As a Full Stack Developer, I focus on crafting beautiful, optimizing and
           responsive web experiences.
         </p>
 
