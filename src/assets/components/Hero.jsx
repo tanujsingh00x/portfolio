@@ -46,7 +46,7 @@ const Hero = () => {
 
         {/* Button */}
         <a
-          href="/TanujCV.pdf"
+          href="/TANUJCV.pdf"
           download
           className="inline-block bg-black text-white font-semibold px-6 py-3 rounded-full hover:bg-gray-900 transition-colors duration-300"
         >
